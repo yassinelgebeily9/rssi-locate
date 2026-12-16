@@ -1,0 +1,10 @@
+data/
+
+# Python build/cache files
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
